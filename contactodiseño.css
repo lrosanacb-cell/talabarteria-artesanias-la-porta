@@ -1,0 +1,228 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #c5bcb2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3E271D;
+}
+
+/*ESTILO DE LA BARRA SUPERIOR*/
+.barra-superior {
+    background-color: #3E271D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 75px;
+    width: 100vw;
+    box-sizing: border-box;
+}
+
+.brand-identify {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.1;
+}
+
+.brand-main {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: georgia, serif;
+}
+
+.brand-sub {
+    color: #c5bcb2;
+    font-size: 1rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+.menu-navegacion {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.menu-navegacion li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    padding-bottom: 4px;
+    position: relative;
+    display: inline-block;
+}
+
+/* EFECTO DE LA BARRITA DESLIZANTE*/
+.menu-navegacion li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: #ffffff;
+    transition: width 0.3s ease-in-out;
+}
+
+.menu-navegacion li a:hover::after,
+.menu-navegacion li a.active::after {
+    width: 100%;
+}
+
+nav a:hover{
+    color: #ffffff;
+}
+
+nav a.active {
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 4px;
+    font-weight: bold;
+}
+
+/*--- seccion principal de contacto---*/
+.contenedor-contacto {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; 
+    padding: 60px 8%;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*---estilo gemelo de las tarjetas---*/
+.tarjeta-contacto {
+    background-color: #fdfbf7;
+    flex: 1;
+    max-width: 450px;
+    padding: 45px 40px;
+    border-radius: 45px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* titulos internos*/
+.subtitulo-tarjeta {
+    font-size: 2rem;
+    font-family: georgia, serif;
+    color: #3E271D;
+    margin-bottom: 30px;
+}
+
+.tarjeta-contacto h2 {
+    font-size: 2rem;
+    font: georgia, serif;
+    color: #3E271D;
+    margin-bottom: 30px;
+}
+
+/*---diseño tarjeta contacto whatsapp izquierda---*/
+.icono-whatsapp-wrapper {
+    background-color: #efece6;
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    padding: 15px; 
+    box-sizing: border-box; /*evita que l cajita se estire por el padding */
+}
+
+/*---COLTROL DEL TAMAÑO DEL LOGO---*/
+.icono-whatsapp-wrapper img {
+    width: 100%; /* se estira maximo hasta cubrir el ancho de la caja de 80px*/
+    height: 100%; /*se estira maximo hasta cubrir el alto de la caja de 80px*/
+    object-fit: contain; /*mantiene la proporcion perfecta sin deformar el circulo */
+}
+
+.texto-llamado {
+    font-size: 1.5rem;
+    color: #3E271D;
+    margin-bottom: 20px;
+}
+
+.btn-whatsapp-directo {
+    display: inline-block;
+    background-color: #3E271D;
+    color: #ffffff;
+    text-decoration: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: backgroupd-color 0.3s;
+    margin-bottom: 15px;
+}
+
+.btn-whatsapp-directo:hover {
+    background-color: #563729;
+}
+
+/*---diseño de la tarjeta info (derecha)---*/
+.tarjeta-info {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.datos-tienda {
+    width: 100%;
+    font-style: normal;
+}
+
+.linea-dato {
+    font-size: 1rem;
+    color: #3E271D;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ebe7e0;
+    line-height: 1.5;
+}
+
+.linea-dato {
+    font-weight: bold;
+}
+
+.no-border {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+/* foto del mapa */
+.contenedor-mapa-real {
+    width: 100%;
+    max-width: 550PX;
+    margin: 25px auto 0 auto;
+    height: 220px;         
+    border-radius: 20px;   
+    overflow: hidden;      
+    margin-top: 20px;      
+    box-shadow: 0 4PX 10px rgba(0,0,0,0.05);
+    border: 1PX solid #ebe7e0;
+}
+
+.foto-mapa-reemplazo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     
+    object-position: center;
+}
