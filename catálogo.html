@@ -1,21 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo - talabartería - Artesanias - La Porta</title>
+    <title>Catálogo - Talabartería - Artesanías La Porta</title>
     <link rel="stylesheet" href="catalogodiseño.css">
-
 </head>
 
 <body>
     <header class="barra-superior">
-        <div class="brand-identity">
-            <span class="brand-main">Artesanias La Porta</span><br>
-            <span class="brand-sub">Talabartería</span>
-        </div>
-        <nav>
+        <a class="identidad-marca" href="index.html" aria-label="Artesanías La Porta, inicio">
+            <img src="logo talabarteria.png" alt="Logo de Artesanías La Porta" class="logo-empresa">
+            <span class="brand-identity">
+                <span class="brand-main">Artesanías La Porta</span>
+                <span class="brand-sub">Talabartería</span>
+            </span>
+        </a>
+
+        <nav aria-label="Menú principal">
             <ul class="menu-navegacion">
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="catálogo.html" class="active">Catálogo</a></li>
@@ -30,40 +33,40 @@
             <input type="text" id="buscador" placeholder="Buscar producto...">
         </div>
 
-        <section class="filtros-categorias">
-            <button class="btn-filtro" data-categoria="todos">Todos</button>
-            <button class="btn-filtro" data-categoria="alpargatas">Alpargatas</button>
-            <button class="btn-filtro" data-categoria="aperos">Aperos</button>
-            <button class="btn-filtro" data-categoria="apretadores">Apretadores</button>
-            <button class="btn-filtro" data-categoria="arañas">Arañas</button>
-            <button class="btn-filtro" data-categoria="arciones">Arciones</button>
-            <button class="btn-filtro" data-categoria="barbadas">Barbadas</button>
-            <button class="btn-filtro" data-categoria="baticolas">Baticolas</button>
-            <button class="btn-filtro" data-categoria="botas">Botas</button>
-            <button class="btn-filtro" data-categoria="bozales">Bozales</button>
-            <button class="btn-filtro" data-categoria="cabezales">Cabezales</button>
-            <button class="btn-filtro" data-categoria="chalecos">Chalecos</button>
-            <button class="btn-filtro" data-categoria="cinchas">Cinchas</button>
-            <button class="btn-filtro" data-categoria="cinturones">Cinturones</button>
-            <button class="btn-filtro" data-categoria="cuchillos">Cuchillos</button>
-            <button class="btn-filtro" data-categoria="enjalmas">Enjalmas</button>
-            <button class="btn-filtro" data-categoria="gazas">Gazas</button>
-            <button class="btn-filtro" data-categoria="espuelas">Espuelas</button>
-            <button class="btn-filtro" data-categoria="estribos">Estribos</button>
-            <button class="btn-filtro" data-categoria="frenos">Frenos</button>
-            <button class="btn-filtro" data-categoria="fundas">Fundas</button>
-            <button class="btn-filtro" data-categoria="garras">Garras</button>
-            <button class="btn-filtro" data-categoria="gomas">Gomas</button>
-            <button class="btn-filtro" data-categoria="gringolas">Gringolas</button>
-            <button class="btn-filtro" data-categoria="herraduras">Herraduras</button>
-            <button class="btn-filtro" data-categoria="hevillas">Hevillas</button>
-            <button class="btn-filtro" data-categoria="llaveros">Llaveros</button>
-            <button class="btn-filtro" data-categoria="monturas">Monturas</button>
-            <button class="btn-filtro" data-categoria="pecheras">Pecheras</button>
-            <button class="btn-filtro" data-categoria="riendas">Riendas</button>
-            <button class="btn-filtro" data-categoria="sombreros">Sombreros</button>
-            <button class="btn-filtro" data-categoria="testeras">Testeras</button>
-        </section><br>
+        <section class="filtros-categorias" aria-label="Categorías de productos">
+            <button type="button" class="btn-filtro btn-activo" data-categoria="todos">Todos</button>
+            <button type="button" class="btn-filtro" data-categoria="alpargatas">Alpargatas</button>
+            <button type="button" class="btn-filtro" data-categoria="aperos">Aperos</button>
+            <button type="button" class="btn-filtro" data-categoria="apretadores">Apretadores</button>
+            <button type="button" class="btn-filtro" data-categoria="arañas">Arañas</button>
+            <button type="button" class="btn-filtro" data-categoria="arciones">Arciones</button>
+            <button type="button" class="btn-filtro" data-categoria="barbadas">Barbadas</button>
+            <button type="button" class="btn-filtro" data-categoria="baticolas">Baticolas</button>
+            <button type="button" class="btn-filtro" data-categoria="botas">Botas</button>
+            <button type="button" class="btn-filtro" data-categoria="bozales">Bozales</button>
+            <button type="button" class="btn-filtro" data-categoria="cabezales">Cabezales</button>
+            <button type="button" class="btn-filtro" data-categoria="chalecos">Chalecos</button>
+            <button type="button" class="btn-filtro" data-categoria="cinchas">Cinchas</button>
+            <button type="button" class="btn-filtro" data-categoria="cinturones">Cinturones</button>
+            <button type="button" class="btn-filtro" data-categoria="cuchillos">Cuchillos</button>
+            <button type="button" class="btn-filtro" data-categoria="enjalmas">Enjalmas</button>
+            <button type="button" class="btn-filtro" data-categoria="gazas">Gazas</button>
+            <button type="button" class="btn-filtro" data-categoria="espuelas">Espuelas</button>
+            <button type="button" class="btn-filtro" data-categoria="estribos">Estribos</button>
+            <button type="button" class="btn-filtro" data-categoria="frenos">Frenos</button>
+            <button type="button" class="btn-filtro" data-categoria="fundas">Fundas</button>
+            <button type="button" class="btn-filtro" data-categoria="garras">Garras</button>
+            <button type="button" class="btn-filtro" data-categoria="gomas">Gomas</button>
+            <button type="button" class="btn-filtro" data-categoria="gringolas">Gringolas</button>
+            <button type="button" class="btn-filtro" data-categoria="herraduras">Herraduras</button>
+            <button type="button" class="btn-filtro" data-categoria="hevillas">Hevillas</button>
+            <button type="button" class="btn-filtro" data-categoria="llaveros">Llaveros</button>
+            <button type="button" class="btn-filtro" data-categoria="monturas">Monturas</button>
+            <button type="button" class="btn-filtro" data-categoria="pecheras">Pecheras</button>
+            <button type="button" class="btn-filtro" data-categoria="riendas">Riendas</button>
+            <button type="button" class="btn-filtro" data-categoria="sombreros">Sombreros</button>
+            <button type="button" class="btn-filtro" data-categoria="testeras">Testeras</button>
+        </section>
 
         <section class="productos-grid">
             <article class="tarjeta-producto" data-categoria="alpargatas">
@@ -106,7 +109,7 @@
 
             <article class="tarjeta-producto" data-categoria="alpargatas">
                 <a href="alpargatasniño.png" target="_blank">
-                    <img src="alpargatasniño.png" alt="">
+                    <img src="alpargatasniño.png" alt="Cotizas Llaneras Infantiles en Cuero Natural con Pelo">
                 </a>
                 <div class="info-producto">
                     <h3>Cotizas Llaneras Infantiles en Cuero Natural con Pelo</h3>
@@ -127,7 +130,6 @@
                     <p class="precio">65.000$</p>
                 </div>
             </article>
-
 
             <article class="tarjeta-producto" data-categoria="aperos">
                 <a href="apero.png" target="_blank">
@@ -341,7 +343,6 @@
                     <p class="precio">75.000$</p>
                 </div>
             </article>
-
 
             <article class="tarjeta-producto" data-categoria="bozales">
                 <a href="bozalparaamanzar.png" target="_blank">
@@ -790,8 +791,8 @@
             </article>
 
             <article class="tarjeta-producto" data-categoria="gringolas">
-                <a href="gringolas.png" target="_blank"></a>
-                <img src="gringolas.png" alt="Careta para caballos con copas ciegas">
+                <a href="gringolas.png" target="_blank">
+                    <img src="gringolas.png" alt="Careta para caballos con copas ciegas">
                 </a>
                 <div class="info-producto">
                     <h3>Gringolas para Caballos Con Copas Ciegas</h3>
@@ -803,8 +804,8 @@
             </article>
 
             <article class="tarjeta-producto" data-categoria="gringolas">
-                <a href="gringola 2.png" target="_blank"></a>
-                <img src="gringola 2.png" alt="Careta para caballos con copas ciegas">
+                <a href="gringola 2.png" target="_blank">
+                    <img src="gringola 2.png" alt="Careta para caballos con copas ciegas">
                 </a>
                 <div class="info-producto">
                     <h3>Gringolas Con Copas Ciegas</h3>
@@ -815,7 +816,6 @@
                     <p class="precio">35.000$</p>
                 </div>
             </article>
-
 
             <article class="tarjeta-producto" data-categoria="herraduras">
                 <a href="herradura.png" target="_blank">
@@ -1071,7 +1071,6 @@
         const buscador = document.getElementById('buscador');
 
         buscador.addEventListener('input', (e) => {
-            // Normaliza el texto para ignorar mayúsculas y tildes (ej. "araña" -> "arana")
             const texto = e.target.value
                 .toLowerCase()
                 .trim()
@@ -1087,7 +1086,6 @@
                         .normalize("NFD")
                         .replace(/[\u0300-\u036f]/g, "");
 
-                    // Oculta la tarjeta si el título NO contiene el texto buscado
                     tarjeta.classList.toggle('oculto', !titulo.includes(texto));
                 }
             });
@@ -1101,22 +1099,18 @@
 
             botonesFiltro.forEach(boton => {
                 boton.addEventListener('click', () => {
-                    // Cambiar la clase activa del botón presionado
                     botonesFiltro.forEach(btn => btn.classList.remove('btn-activo'));
                     boton.classList.add('btn-activo');
 
-                    // Obtener la categoría del botón seleccionado
                     const categoria = boton.getAttribute('data-categoria');
 
-                    // Filtrar las tarjetas de productos
                     productos.forEach(producto => {
                         const categoriaProducto = producto.getAttribute('data-categoria');
 
-                        // Si coincide la categoría, se muestra; de lo contrario, se oculta
                         if (categoria === 'todos' || categoriaProducto === categoria) {
-                            producto.style.display = 'block';
+                            producto.classList.remove('oculto-categoria');
                         } else {
-                            producto.style.display = 'none';
+                            producto.classList.add('oculto-categoria');
                         }
                     });
                 });

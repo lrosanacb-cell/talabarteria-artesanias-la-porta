@@ -1,3 +1,11 @@
+:root {
+    --vino: #3e171d;
+    --marron: #3e271d;
+    --marron-medio: #615146;
+    --crema: #fdfbf7;
+    --beige: #c5bcb2;
+    --blanco: #ffffff;
+}
 
 * {
     margin: 0;
@@ -5,111 +13,141 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-x: hidden;
+}
+
 body {
-    background-color: #c5bcb2;
+    width: 100%;
+    overflow-x: hidden;
+    background-color: var(--beige);
     font-family: Arial, Helvetica, sans-serif;
-    color: #3E271D;
+    color: var(--marron);
+    line-height: 1.6;
 }
 
-/*ESTILO DE LA BARRA SUPERIOR*/
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ENCABEZADO (MISMO ESTILO QUE EN PRINCIPAL) */
 .barra-superior {
-    background-color: #3E271D;
+    width: 100%;
+    min-height: 92px;
+    padding: 12px 5%;
+    background-color: var(--vino);
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 0 5%;
-    height: 75px;
-    width: 100vw;
-    box-sizing: border-box;
+    justify-content: space-between;
+    gap: 24px;
+    position: relative;
+    z-index: 10;
 }
 
-.brand-identify {
+.identidad-marca {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.logo-empresa {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 50%;
+    flex: 0 0 auto;
+}
+
+.brand-identity {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    line-height: 1.1;
+    line-height: 1.15;
 }
 
 .brand-main {
-    color: #ffffff;
-    font-size: 1.8rem;
+    margin: 0;
+    color: var(--blanco);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.15rem, 2vw, 1.7rem);
     font-weight: bold;
-    letter-spacing: 2px;
-    font-family: georgia, serif;
+    letter-spacing: 1px;
 }
 
 .brand-sub {
-    color: #c5bcb2;
-    font-size: 1rem;
-    letter-spacing: 4px;
+    margin: 5px 0 0;
+    color: var(--beige);
+    font-size: 0.78rem;
+    font-weight: normal;
     text-transform: uppercase;
-    margin-top: 5px;
+    letter-spacing: 4px;
 }
 
 .menu-navegacion {
     display: flex;
-    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 26px;
     list-style: none;
-    gap: 30px;
     margin: 0;
     padding: 0;
 }
-.menu-navegacion li a {
+
+.menu-navegacion a {
+    display: inline-block;
+    position: relative;
+    padding: 8px 0;
+    color: var(--blanco);
     text-decoration: none;
-    color: #ffffff;
     font-size: 0.95rem;
     font-weight: bold;
-    font-family: Arial, sans-serif;
-    padding-bottom: 4px;
-    position: relative;
-    display: inline-block;
+    transition: color 0.25s ease;
 }
 
-/* EFECTO DE LA BARRITA DESLIZANTE*/
-.menu-navegacion li a::after {
-    content: '';
+.menu-navegacion a:hover,
+.menu-navegacion a:focus-visible {
+    color: var(--beige);
+}
+
+.menu-navegacion a::after {
+    content: "";
     position: absolute;
-    width: 0;
-    height: 3px;
-    bottom: 0;
     left: 0;
-    background-color: #ffffff;
-    transition: width 0.3s ease-in-out;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background: var(--beige);
+    transition: width 0.25s ease;
 }
 
-.menu-navegacion li a:hover::after,
-.menu-navegacion li a.active::after {
+.menu-navegacion a:hover::after,
+.menu-navegacion a:focus-visible::after,
+.menu-navegacion a.active::after {
     width: 100%;
 }
 
-nav a:hover{
-    color: #ffffff;
-}
-
-nav a.active {
-    border-bottom: 2px solid #ffffff;
-    padding-bottom: 4px;
-    font-weight: bold;
-}
-
-/*--- seccion principal de contacto---*/
+/* SECCIÓN PRINCIPAL DE CONTACTO */
 .contenedor-contacto {
-    display: flex;
-    justify-content: center;
-    align-items: stretch; 
-    padding: 60px 8%;
-    gap: 40px;
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
+    padding: 50px 6%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 32px;
 }
 
-/*---estilo gemelo de las tarjetas---*/
 .tarjeta-contacto {
-    background-color: #fdfbf7;
-    flex: 1;
-    max-width: 450px;
-    padding: 45px 40px;
-    border-radius: 45px;
+    background-color: var(--crema);
+    flex: 1 1 320px;
+    max-width: 460px;
+    padding: 40px 32px;
+    border-radius: 32px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
     display: flex;
     flex-direction: column;
@@ -117,68 +155,69 @@ nav a.active {
     text-align: center;
 }
 
-/* titulos internos*/
 .subtitulo-tarjeta {
-    font-size: 2rem;
-    font-family: georgia, serif;
-    color: #3E271D;
-    margin-bottom: 30px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--marron-medio);
+    margin-bottom: 10px;
 }
 
 .tarjeta-contacto h2 {
-    font-size: 2rem;
-    font: georgia, serif;
-    color: #3E271D;
-    margin-bottom: 30px;
+    font-size: 1.9rem;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--marron);
+    margin-bottom: 24px;
+    line-height: 1.2;
 }
 
-/*---diseño tarjeta contacto whatsapp izquierda---*/
 .icono-whatsapp-wrapper {
     background-color: #efece6;
-    width: 80px;
-    height: 80px;
+    width: 100px;
+    height: 100px;
     border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 25px;
-    padding: 15px; 
-    box-sizing: border-box; /*evita que l cajita se estire por el padding */
+    margin-bottom: 20px;
+    padding: 15px;
 }
 
-/*---COLTROL DEL TAMAÑO DEL LOGO---*/
 .icono-whatsapp-wrapper img {
-    width: 100%; /* se estira maximo hasta cubrir el ancho de la caja de 80px*/
-    height: 100%; /*se estira maximo hasta cubrir el alto de la caja de 80px*/
-    object-fit: contain; /*mantiene la proporcion perfecta sin deformar el circulo */
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .texto-llamado {
-    font-size: 1.5rem;
-    color: #3E271D;
+    font-size: 1.15rem;
+    color: var(--marron);
     margin-bottom: 20px;
 }
 
 .btn-whatsapp-directo {
-    display: inline-block;
-    background-color: #3E271D;
-    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--vino);
+    color: var(--blanco);
     text-decoration: none;
     width: 100%;
-    padding: 16px;
+    max-width: 280px;
+    padding: 15px 20px;
     border-radius: 50px;
     font-weight: bold;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     letter-spacing: 1px;
-    transition: backgroupd-color 0.3s;
-    margin-bottom: 15px;
+    transition: background-color 0.3s;
 }
 
 .btn-whatsapp-directo:hover {
     background-color: #563729;
 }
 
-/*---diseño de la tarjeta info (derecha)---*/
 .tarjeta-info {
     align-items: flex-start;
     text-align: left;
@@ -190,39 +229,128 @@ nav a.active {
 }
 
 .linea-dato {
-    font-size: 1rem;
-    color: #3E271D;
-    padding-bottom: 15px;
-    margin-bottom: 15px;
+    font-size: 0.98rem;
+    font-weight: bold;
+    color: var(--marron);
+    padding-bottom: 14px;
+    margin-bottom: 14px;
     border-bottom: 1px solid #ebe7e0;
     line-height: 1.5;
-}
-
-.linea-dato {
-    font-weight: bold;
+    overflow-wrap: anywhere;
 }
 
 .no-border {
     border-bottom: none;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
-/* foto del mapa */
 .contenedor-mapa-real {
     width: 100%;
-    max-width: 550PX;
-    margin: 25px auto 0 auto;
-    height: 220px;         
-    border-radius: 20px;   
-    overflow: hidden;      
-    margin-top: 20px;      
-    box-shadow: 0 4PX 10px rgba(0,0,0,0.05);
-    border: 1PX solid #ebe7e0;
+    max-width: 550px;
+    height: 210px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ebe7e0;
 }
 
 .foto-mapa-reemplazo {
     width: 100%;
     height: 100%;
-    object-fit: cover;     
+    object-fit: cover;
     object-position: center;
 }
+
+/* ADAPTACIÓN A TABLET Y TELÉFONOS */
+@media (max-width: 850px) {
+    .barra-superior {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 5%;
+    }
+
+    .identidad-marca {
+        justify-content: center;
+    }
+
+    .menu-navegacion {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .contenedor-contacto {
+        flex-direction: column;
+        align-items: center;
+        padding: 36px 5%;
+        gap: 24px;
+    }
+
+    .tarjeta-contacto {
+        width: 100%;
+        max-width: 440px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-empresa {
+        width: 56px;
+        height: 56px;
+    }
+
+    .brand-main {
+        font-size: 1.15rem;
+    }
+
+    .brand-sub {
+        font-size: 0.7rem;
+        letter-spacing: 3px;
+    }
+
+    .menu-navegacion {
+        gap: 16px;
+    }
+
+    .menu-navegacion a {
+        font-size: 0.88rem;
+    }
+
+    .contenedor-contacto {
+        padding: 24px 14px 44px;
+    }
+
+    .tarjeta-contacto {
+        width: 100%;
+        max-width: 340px;
+        padding: 26px 20px;
+        border-radius: 24px;
+    }
+
+    .tarjeta-contacto h2 {
+        font-size: 1.5rem;
+        margin-bottom: 18px;
+    }
+
+    .texto-llamado {
+        font-size: 1rem;
+    }
+
+    .contenedor-mapa-real {
+        height: 175px;
+    }
+}
+```[cite: 1, 2, 3, 4, 5, 6]
+
+---
+
+### Cómo verificar que quedó bien
+1. **Barra superior y sin desborde sobre el catálogo:** Abre `catálogo.html` en móvil (o reduce el ancho del navegador a unos `375px` en herramientas de desarrollador) y revisa que aparezca un solo encabezado con el logo, título y menú, y que el buscador y las categorías empiecen limpiamente debajo sin quedar cubiertos.
+2. **Categorías horizontales y compactas:** Comprueba en pantalla de celular (`<= 520px`) que las etiquetas de categorías se acomoden en filas horizontales con letras y espacios compactos y que todas quepan dentro del ancho sin cortarse a los lados.
+3. **Tarjetas centradas en celular:** Verifica en pantalla pequeña que cada tarjeta de producto tenga un ancho contenido (`270px` / hasta `86%`), centrada en la pantalla y sin estirarse al 100% del ancho ni separarse hacia los bordes.
+4. **Página de contacto completa:** Abre `contacto.html` en celular y confirma que tanto la tarjeta de WhatsApp como la de información y mapa se muestren completas y centradas, sin verse recortadas ni mostrando solo la mitad.
+
+<ElicitationsGroup message="Si al probar en tu teléfono quieres ajustar algún detalle fino:">
+  <Elicitation label="Ajustar tamaño de categorías" query="En el celular las categorías se ven muy pequeñas o muy grandes; ajustemos el tamaño de letra y separación."/>
+  <Elicitation label="Ajustar ancho de tarjetas" query="En el celular quiero cambiar el ancho o el centrado de las tarjetas de productos del catálogo."/>
+  <Elicitation label="Ajustar vista de contacto" query="En el celular la página de contacto aún se ve algo grande o recortada; ajustémosla."/>
+</ElicitationsGroup>
