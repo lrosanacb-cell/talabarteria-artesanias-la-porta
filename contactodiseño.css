@@ -339,18 +339,3 @@ img {
         height: 175px;
     }
 }
-```[cite: 1, 2, 3, 4, 5, 6]
-
----
-
-### Cómo verificar que quedó bien
-1. **Barra superior y sin desborde sobre el catálogo:** Abre `catálogo.html` en móvil (o reduce el ancho del navegador a unos `375px` en herramientas de desarrollador) y revisa que aparezca un solo encabezado con el logo, título y menú, y que el buscador y las categorías empiecen limpiamente debajo sin quedar cubiertos.
-2. **Categorías horizontales y compactas:** Comprueba en pantalla de celular (`<= 520px`) que las etiquetas de categorías se acomoden en filas horizontales con letras y espacios compactos y que todas quepan dentro del ancho sin cortarse a los lados.
-3. **Tarjetas centradas en celular:** Verifica en pantalla pequeña que cada tarjeta de producto tenga un ancho contenido (`270px` / hasta `86%`), centrada en la pantalla y sin estirarse al 100% del ancho ni separarse hacia los bordes.
-4. **Página de contacto completa:** Abre `contacto.html` en celular y confirma que tanto la tarjeta de WhatsApp como la de información y mapa se muestren completas y centradas, sin verse recortadas ni mostrando solo la mitad.
-
-<ElicitationsGroup message="Si al probar en tu teléfono quieres ajustar algún detalle fino:">
-  <Elicitation label="Ajustar tamaño de categorías" query="En el celular las categorías se ven muy pequeñas o muy grandes; ajustemos el tamaño de letra y separación."/>
-  <Elicitation label="Ajustar ancho de tarjetas" query="En el celular quiero cambiar el ancho o el centrado de las tarjetas de productos del catálogo."/>
-  <Elicitation label="Ajustar vista de contacto" query="En el celular la página de contacto aún se ve algo grande o recortada; ajustémosla."/>
-</ElicitationsGroup>
